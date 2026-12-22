@@ -1,0 +1,17 @@
+{
+  "schemaId": "urn:gala:schema:publication:2.0.0",
+  "schemaVersion": "2.0.0",
+  "id": "01a29ddc-9fb2-7c55-ab5c-fd6e3ce68b1b",
+  "slug": "empirelimousine",
+  "title": "empirelimousine",
+  "description": "empirelimousine",
+  "canonicalBase": "https://theempirelimousines-gif.github.io/chauffeur-service-fort-lauderdale/",
+  "defaultLanguage": "en-US",
+  "authors": ["gala/authors/placeholder-author.json"],
+  "socialLinks": [],
+  "policies": {
+    "terms": { "title": "Terms", "body": "gala/theme-pages/terms.md" },
+    "privacy": { "title": "Privacy", "body": "gala/theme-pages/privacy.md" }
+  },
+  "extensions": {}
+}

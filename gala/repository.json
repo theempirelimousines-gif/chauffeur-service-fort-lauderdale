@@ -1,0 +1,23 @@
+{
+  "schemaId": "urn:gala:schema:repository:2.0.0",
+  "schemaVersion": "2.0.0",
+  "publicationId": "01a29ddc-9fb2-7c55-ab5c-fd6e3ce68b1b",
+  "publication": "gala/publication.json",
+  "appearance": "gala/appearance.json",
+  "navigation": "gala/navigation.json",
+  "modules": "gala/modules",
+  "contentRoots": [
+    {
+      "kind": "article",
+      "path": "content",
+      "include": ["**"],
+      "exclude": []
+    }
+  ],
+  "assetRoots": [{ "path": "assets" }],
+  "generatedSourceRoots": [],
+  "defaultLanguage": "en-US",
+  "routeNormalizationProfile": "directory-index",
+  "minimumToolVersion": "^2.0.0",
+  "extensions": {}
+}
